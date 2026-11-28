@@ -1,0 +1,33 @@
+{
+  "kind": "live_verified",
+  "observed_at": "2026-11-27T16:41:29.7889845+00:00",
+  "router": "vyos-lab",
+  "checks": [
+    {
+      "label": "Before outage",
+      "sent": 2,
+      "received": 2,
+      "commit": "c3db3951c3cf86ee3aa8b8bd54cc6b77511cf63f"
+    },
+    {
+      "label": "During outage",
+      "sent": 2,
+      "received": 0,
+      "commit": "7a854cd38a8c62fca670694b63c633c2228f81d9"
+    },
+    {
+      "label": "After recovery",
+      "sent": 3,
+      "received": 3,
+      "seconds": 3.044,
+      "commit": "3a6d12ad65b035f4662d65ef4ac997fac58c3513"
+    },
+    {
+      "label": "Connectivity check",
+      "sent": 2,
+      "received": 2
+    }
+  ],
+  "approved_after": "5be81dcf7eb03cec40ba919569847a130711e0af",
+  "cleanup_commit": "5774805ec1ad8f63033c3bc6ca764926ce7f3776"
+}

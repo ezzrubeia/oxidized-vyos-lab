@@ -1,0 +1,9 @@
+services:
+  oxidized:
+    volumes:
+      - type: bind
+        source: ./syslog
+        target: /opt/oxidized-syslog
+        read_only: true
+        bind:
+          create_host_path: false

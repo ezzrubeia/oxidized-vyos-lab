@@ -1,0 +1,33 @@
+name: oxidized-phase1
+
+services:
+  oxidized:
+    image: oxidized/oxidized:0.38.0
+    user: "30000:30000"
+    command: ["oxidized"]
+    cap_drop: [ALL]
+    tmpfs:
+      - /run/oxidized:uid=30000,gid=30000,mode=0700
+    volumes:
+      - backups:/home/oxidized/.config/oxidized
+      - type: bind
+        source: ./oxidized.config
+        target: /home/oxidized/.config/oxidized/config
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./router.db
+        target: /home/oxidized/.config/oxidized/router.db
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./known_hosts
+        target: /home/oxidized/.ssh/known_hosts
+        read_only: true
+        bind:
+          create_host_path: false
+
+volumes:
+  backups:

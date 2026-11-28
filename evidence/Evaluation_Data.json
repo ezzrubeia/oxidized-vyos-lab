@@ -1,0 +1,514 @@
+{
+  "description": "Selected measurement fields from packaged experiment records and read-only local dashboard exports. Times with a Z suffix or UTC offset are absolute timestamps. Durations are in seconds.",
+  "route_recovery": [
+    {
+      "node": "vyos-lab",
+      "observed_at": "2026-11-27T18:41:29.7889845+02:00",
+      "before": {
+        "sent": 2,
+        "received": 2,
+        "git_commit": "c3db3951c3cf86ee3aa8b8bd54cc6b77511cf63f"
+      },
+      "fault": {
+        "sent": 2,
+        "received": 0,
+        "git_commit": "7a854cd38a8c62fca670694b63c633c2228f81d9"
+      },
+      "after": {
+        "sent": 3,
+        "received": 3,
+        "git_commit": "3a6d12ad65b035f4662d65ef4ac997fac58c3513"
+      },
+      "first_reply_seconds": 3.044
+    },
+    {
+      "node": "vyos-lab-2",
+      "observed_at": "2026-11-27T21:41:58.374463Z",
+      "before": {
+        "sent": 2,
+        "received": 2,
+        "git_commit": "a7efabe2c88cc24ce9c4f222b08de8ce87e92f6f"
+      },
+      "fault": {
+        "sent": 2,
+        "received": 0,
+        "git_commit": "927bb93f529d51d0eedb719a3d8a4b2a1c358cc3"
+      },
+      "after": {
+        "sent": 3,
+        "received": 3,
+        "git_commit": "8eb7fe61add8d8804a6abe814ee2de0d0fb84786"
+      },
+      "first_reply_seconds": 5.441
+    }
+  ],
+  "guarded_changes": [
+    {
+      "node": "vyos-lab",
+      "scenario": "confirm",
+      "outcome": "success",
+      "first_reply_seconds": null,
+      "events": [
+        {
+          "kind": "guarded_started",
+          "time": "2026-11-28T13:11:42.709825Z"
+        },
+        {
+          "kind": "config_changed",
+          "time": "2026-11-28T13:11:53.833814Z"
+        },
+        {
+          "kind": "syslog_received",
+          "time": "2026-11-28T13:11:54.114525Z"
+        },
+        {
+          "kind": "client_check",
+          "time": "2026-11-28T13:11:56.553728Z",
+          "icmp": {
+            "sent": 2,
+            "received": 2
+          }
+        },
+        {
+          "kind": "protected_git",
+          "time": "2026-11-28T13:12:08.294367Z",
+          "git_commit": "b10a0e50278dd0bdbf2009d0314f6a1e56a8088b"
+        },
+        {
+          "kind": "protected_confirmed",
+          "time": "2026-11-28T13:12:12.871931Z"
+        },
+        {
+          "kind": "protected_complete",
+          "time": "2026-11-28T13:12:37.808255Z",
+          "icmp": {
+            "sent": 3,
+            "received": 3
+          },
+          "git_commit": "4488f4f60e2b29581279fa87076e2d42f3827507"
+        }
+      ]
+    },
+    {
+      "node": "vyos-lab",
+      "scenario": "rollback",
+      "outcome": "success",
+      "first_reply_seconds": 71.888,
+      "events": [
+        {
+          "kind": "guarded_started",
+          "time": "2026-11-28T13:20:42.3932Z"
+        },
+        {
+          "kind": "config_changed",
+          "time": "2026-11-28T13:20:53.299549Z"
+        },
+        {
+          "kind": "syslog_received",
+          "time": "2026-11-28T13:20:53.563937Z"
+        },
+        {
+          "kind": "client_check",
+          "time": "2026-11-28T13:20:57.066722Z",
+          "icmp": {
+            "sent": 2,
+            "received": 0
+          }
+        },
+        {
+          "kind": "protected_git",
+          "time": "2026-11-28T13:20:58.711114Z",
+          "git_commit": "84a6edca235b8c8f5e5cffa018f451fe1bbacacc"
+        },
+        {
+          "kind": "policy_failed",
+          "time": "2026-11-28T13:20:58.713521Z",
+          "git_commit": "84a6edca235b8c8f5e5cffa018f451fe1bbacacc"
+        },
+        {
+          "kind": "protected_recovered",
+          "time": "2026-11-28T13:22:01.327377Z",
+          "icmp": {
+            "sent": 1,
+            "received": 1
+          }
+        },
+        {
+          "kind": "protected_complete",
+          "time": "2026-11-28T13:22:24.785069Z",
+          "icmp": {
+            "sent": 3,
+            "received": 3
+          },
+          "git_commit": "d03aadf5d94936d38b02ee8e043097675017a6f7"
+        }
+      ]
+    },
+    {
+      "node": "vyos-lab-2",
+      "scenario": "confirm",
+      "outcome": "failed",
+      "first_reply_seconds": null,
+      "events": [
+        {
+          "kind": "guarded_started",
+          "time": "2026-11-28T09:46:31.500301Z"
+        },
+        {
+          "kind": "config_changed",
+          "time": "2026-11-28T09:46:40.762428Z"
+        },
+        {
+          "kind": "syslog_received",
+          "time": "2026-11-28T09:46:40.930085Z"
+        },
+        {
+          "kind": "client_check",
+          "time": "2026-11-28T09:46:43.245838Z",
+          "icmp": {
+            "sent": 2,
+            "received": 2
+          }
+        },
+        {
+          "kind": "protected_git",
+          "time": "2026-11-28T09:46:47.688542Z",
+          "git_commit": "b936dafa77c08a9c0ca226b634efaf6c40059b1d"
+        },
+        {
+          "kind": "protected_confirmed",
+          "time": "2026-11-28T09:46:50.13594Z"
+        }
+      ]
+    },
+    {
+      "node": "vyos-lab-2",
+      "scenario": "confirm",
+      "outcome": "success",
+      "first_reply_seconds": null,
+      "events": [
+        {
+          "kind": "guarded_started",
+          "time": "2026-11-28T09:53:42.898322Z"
+        },
+        {
+          "kind": "config_changed",
+          "time": "2026-11-28T09:53:50.8068Z"
+        },
+        {
+          "kind": "syslog_received",
+          "time": "2026-11-28T09:53:50.992174Z"
+        },
+        {
+          "kind": "client_check",
+          "time": "2026-11-28T09:53:53.264408Z",
+          "icmp": {
+            "sent": 2,
+            "received": 2
+          }
+        },
+        {
+          "kind": "protected_git",
+          "time": "2026-11-28T09:53:58.108506Z",
+          "git_commit": "aa0c6702c2b7acbf69277cff3fb0d6867bfc7443"
+        },
+        {
+          "kind": "protected_confirmed",
+          "time": "2026-11-28T09:54:00.33254Z"
+        },
+        {
+          "kind": "protected_complete",
+          "time": "2026-11-28T09:54:19.224932Z",
+          "icmp": {
+            "sent": 3,
+            "received": 3
+          },
+          "git_commit": "ce3e85fac92274d637d74c89e723f6cb85e73c82"
+        }
+      ]
+    },
+    {
+      "node": "vyos-lab-2",
+      "scenario": "rollback",
+      "outcome": "success",
+      "first_reply_seconds": 69.346,
+      "events": [
+        {
+          "kind": "guarded_started",
+          "time": "2026-11-28T09:54:24.200788Z"
+        },
+        {
+          "kind": "config_changed",
+          "time": "2026-11-28T09:54:31.399289Z"
+        },
+        {
+          "kind": "syslog_received",
+          "time": "2026-11-28T09:54:31.566671Z"
+        },
+        {
+          "kind": "client_check",
+          "time": "2026-11-28T09:54:34.837077Z",
+          "icmp": {
+            "sent": 2,
+            "received": 0
+          }
+        },
+        {
+          "kind": "protected_git",
+          "time": "2026-11-28T09:54:39.276886Z",
+          "git_commit": "f0fa5067e1d1740854fb2abaac05bdba9a224163"
+        },
+        {
+          "kind": "policy_failed",
+          "time": "2026-11-28T09:54:39.27739Z",
+          "git_commit": "f0fa5067e1d1740854fb2abaac05bdba9a224163"
+        },
+        {
+          "kind": "protected_recovered",
+          "time": "2026-11-28T09:55:38.378328Z",
+          "icmp": {
+            "sent": 1,
+            "received": 1
+          }
+        },
+        {
+          "kind": "protected_complete",
+          "time": "2026-11-28T09:55:58.697848Z",
+          "icmp": {
+            "sent": 3,
+            "received": 3
+          },
+          "git_commit": "2f4f9f451778e39f87195fbf7b6f4cda566dc9c8"
+        }
+      ]
+    }
+  ],
+  "interface_incident": {
+    "node": "vyos-lab",
+    "interface": "eth1",
+    "state_at_detection": "admin-down",
+    "detected_at": "2026-11-27T20:45:32.459224Z",
+    "recovered_at": "2026-11-27T20:45:38.276304Z",
+    "duration_seconds": 5.817
+  },
+  "syslog_benchmark": [
+    {
+      "node": "vyos-lab",
+      "captured_at": "2026-11-27T18:37:59.7931653+02:00",
+      "window_seconds": 40,
+      "rows": [
+        {
+          "mode": "periodic",
+          "round": 1,
+          "window_seconds": 40,
+          "saved_seconds": 30.378,
+          "pull_count": 1,
+          "pull_statuses": [
+            "success"
+          ],
+          "git_commit": "d8d9bdf48b95fd5e0588ab2ff4d3aacb1df19623",
+          "syslog_transit_seconds": 0.682,
+          "clock_uncertainty_seconds": 0.003
+        },
+        {
+          "mode": "syslog",
+          "round": 1,
+          "window_seconds": 40,
+          "saved_seconds": 4.615,
+          "pull_count": 2,
+          "pull_statuses": [
+            "success",
+            "success"
+          ],
+          "git_commit": "bbec0caeb1874028d0a02e31ace3277e0e69b4fc",
+          "syslog_transit_seconds": 0.016,
+          "clock_uncertainty_seconds": 0.003
+        },
+        {
+          "mode": "periodic",
+          "round": 2,
+          "window_seconds": 40,
+          "saved_seconds": 30.662,
+          "pull_count": 1,
+          "pull_statuses": [
+            "success"
+          ],
+          "git_commit": "9b5b09f901e49ffe8999b8265f84ba9c757a7f79",
+          "syslog_transit_seconds": 0.015,
+          "clock_uncertainty_seconds": 0.003
+        },
+        {
+          "mode": "syslog",
+          "round": 2,
+          "window_seconds": 40,
+          "saved_seconds": 4.606,
+          "pull_count": 2,
+          "pull_statuses": [
+            "success",
+            "success"
+          ],
+          "git_commit": "a109d8ad135cc122deece5f5846d25951b11d036",
+          "syslog_transit_seconds": 0.018,
+          "clock_uncertainty_seconds": 0.003
+        },
+        {
+          "mode": "periodic",
+          "round": 3,
+          "window_seconds": 40,
+          "saved_seconds": 31.231,
+          "pull_count": 1,
+          "pull_statuses": [
+            "success"
+          ],
+          "git_commit": "cb96ba9f24436f7b489a5966569b5fc9135294df",
+          "syslog_transit_seconds": 0.009,
+          "clock_uncertainty_seconds": 0.003
+        },
+        {
+          "mode": "syslog",
+          "round": 3,
+          "window_seconds": 40,
+          "saved_seconds": 6.143,
+          "pull_count": 1,
+          "pull_statuses": [
+            "success"
+          ],
+          "git_commit": "310e6ef70e40f96591f9a5adf904017bab3fd50b",
+          "syslog_transit_seconds": 0.019,
+          "clock_uncertainty_seconds": 0.003
+        },
+        {
+          "mode": "periodic",
+          "round": 4,
+          "window_seconds": 40,
+          "saved_seconds": 27.93,
+          "pull_count": 1,
+          "pull_statuses": [
+            "success"
+          ],
+          "git_commit": "370e390f3854136bb8f5a6f1ff4198814332cdca",
+          "syslog_transit_seconds": 0.017,
+          "clock_uncertainty_seconds": 0.003
+        },
+        {
+          "mode": "syslog",
+          "round": 4,
+          "window_seconds": 40,
+          "saved_seconds": 4.643,
+          "pull_count": 2,
+          "pull_statuses": [
+            "success",
+            "success"
+          ],
+          "git_commit": "80e526f98963f431a737a2997fa97e7430299fab",
+          "syslog_transit_seconds": 0.048,
+          "clock_uncertainty_seconds": 0.003
+        },
+        {
+          "mode": "periodic",
+          "round": 5,
+          "window_seconds": 40,
+          "saved_seconds": 30.337,
+          "pull_count": 1,
+          "pull_statuses": [
+            "success"
+          ],
+          "git_commit": "2c79e1663906b3c6f70dc771ef1075f1629f0d4b",
+          "syslog_transit_seconds": 0.008,
+          "clock_uncertainty_seconds": 0.004
+        },
+        {
+          "mode": "syslog",
+          "round": 5,
+          "window_seconds": 40,
+          "saved_seconds": 4.313,
+          "pull_count": 2,
+          "pull_statuses": [
+            "success",
+            "success"
+          ],
+          "git_commit": "588d40d8677a74962fe079267a7fbe614e23d170",
+          "syslog_transit_seconds": 0.023,
+          "clock_uncertainty_seconds": 0.003
+        }
+      ]
+    },
+    {
+      "node": "vyos-lab-2",
+      "captured_at": "2026-11-27T21:47:48Z",
+      "window_seconds": 40,
+      "rows": [
+        {
+          "mode": "periodic",
+          "round": 1,
+          "saved_seconds": 28.288,
+          "pull_count": 1,
+          "pull_statuses": [
+            "success"
+          ],
+          "git_commit": "f84b7b85c90b200570dbbcf3f513923c36500c2f",
+          "syslog_transit_seconds": 0.037,
+          "clock_uncertainty_seconds": 0.005
+        },
+        {
+          "mode": "syslog",
+          "round": 1,
+          "saved_seconds": 7.188,
+          "pull_count": 1,
+          "pull_statuses": [
+            "success"
+          ],
+          "git_commit": "8fe6cc8529660495740e18ddaa5a48d2c456a21e",
+          "syslog_transit_seconds": 0.028,
+          "clock_uncertainty_seconds": 0.004
+        },
+        {
+          "mode": "periodic",
+          "round": 2,
+          "saved_seconds": 28.469,
+          "pull_count": 1,
+          "pull_statuses": [
+            "success"
+          ],
+          "git_commit": "5fca62663bb7cbe93a1466877fab873c3797f641",
+          "syslog_transit_seconds": 0.035,
+          "clock_uncertainty_seconds": 0.008
+        },
+        {
+          "mode": "syslog",
+          "round": 2,
+          "saved_seconds": 6.244,
+          "pull_count": 1,
+          "pull_statuses": [
+            "success"
+          ],
+          "git_commit": "1e139d2194a8281dfac2992a536334565b47ed34",
+          "syslog_transit_seconds": 0.024,
+          "clock_uncertainty_seconds": 0.005
+        }
+      ]
+    }
+  ],
+  "standby_http": [
+    {
+      "mode": "git",
+      "started_at": "2026-11-28T13:47:50.495365Z",
+      "completed_at": "2026-11-28T13:48:44.216995Z",
+      "handover_seconds": 7.649,
+      "outage_seconds": 3.63,
+      "observed_outage": true,
+      "cleanup_verified": true,
+      "outcome": "success"
+    },
+    {
+      "mode": "vrrp",
+      "started_at": "2026-11-28T13:51:59.163546Z",
+      "completed_at": "2026-11-28T13:52:55.522197Z",
+      "handover_seconds": 2.502,
+      "outage_seconds": null,
+      "observed_outage": false,
+      "cleanup_verified": true,
+      "outcome": "success"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+services:
+  oxidized:
+    ports:
+      - "127.0.0.1:8187:8187"
+    volumes:
+      - type: bind
+        source: ./dashboard
+        target: /opt/oxidized-monitor/dashboard
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./model
+        target: /home/oxidized/.config/oxidized/model
+        read_only: true
+        bind:
+          create_host_path: false
+
+  dashboard:
+    image: oxidized/oxidized:0.38.0
+    user: "30000:30000"
+    command: ["puma", "--bind", "tcp://0.0.0.0:8187", "/opt/oxidized-monitor/monitor.ru"]
+    network_mode: "service:oxidized"
+    depends_on:
+      oxidized:
+        condition: service_started
+        restart: true
+    cap_drop: [ALL]
+    read_only: true
+    stop_grace_period: 90s
+    environment:
+      TZ: Asia/Hebron
+      APPROVED_CONFIG_COMMIT: "${OXIDIZED_APPROVED_COMMIT:-792590c8b824b73a0c86ddf232bdf1f5e67bb8a7}"
+    volumes:
+      - monitor_approval:/home/oxidized/.config
+      - backups:/home/oxidized/.config/oxidized:ro
+      - type: bind
+        source: ./router.db
+        target: /home/oxidized/.config/oxidized/router.db
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./known_hosts
+        target: /home/oxidized/.ssh/known_hosts
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./syslog
+        target: /opt/oxidized-monitor/syslog
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./evidence
+        target: /opt/oxidized-monitor/evidence
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./dashboard
+        target: /opt/oxidized-monitor/dashboard
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./monitor.ru
+        target: /opt/oxidized-monitor/monitor.ru
+        read_only: true
+        bind:
+          create_host_path: false
+
+volumes:
+  monitor_approval:

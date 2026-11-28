@@ -1,0 +1,33 @@
+# Local router inventory, host keys, and environment files
+/router.db
+/router.db.*
+!/router.db.example
+/known_hosts
+/known_hosts.*
+.env
+.env.*
+!.env.example
+
+# Local credentials, backup exports, and editor metadata
+*.key
+*.pem
+*.pfx
+*.p12
+*.ppk
+/configs.git/
+/backups/
+/.aws/
+/.codex/
+/.agents/
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Virtual machine files
+*.iso
+*.qcow2
+*.vmdk
+*.vdi
+*.vhdx
+*.vmx
+*.nvram

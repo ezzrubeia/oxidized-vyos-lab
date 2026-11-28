@@ -1,0 +1,144 @@
+{
+  "kind": "documented",
+  "captured_at": "2026-11-27T16:37:59.7931653+00:00",
+  "started_at": "2026-11-27T16:28:37.5846394+00:00",
+  "window_seconds": 40,
+  "start_commit": "5be81dcf7eb03cec40ba919569847a130711e0af",
+  "cleanup_commit": "c99cf1c0c8683918f0838256ede53bd81ff26c3d",
+  "rows": [
+    {
+      "mode": "periodic",
+      "round": 1,
+      "window_seconds": 40,
+      "saved_seconds": 30.378,
+      "pull_count": 1,
+      "pull_statuses": [
+        "success"
+      ],
+      "git_commit": "d8d9bdf48b95fd5e0588ab2ff4d3aacb1df19623",
+      "syslog_transit_seconds": 0.682,
+      "clock_uncertainty_seconds": 0.003
+    },
+    {
+      "mode": "syslog",
+      "round": 1,
+      "window_seconds": 40,
+      "saved_seconds": 4.615,
+      "pull_count": 2,
+      "pull_statuses": [
+        "success",
+        "success"
+      ],
+      "git_commit": "bbec0caeb1874028d0a02e31ace3277e0e69b4fc",
+      "syslog_transit_seconds": 0.016,
+      "clock_uncertainty_seconds": 0.003
+    },
+    {
+      "mode": "periodic",
+      "round": 2,
+      "window_seconds": 40,
+      "saved_seconds": 30.662,
+      "pull_count": 1,
+      "pull_statuses": [
+        "success"
+      ],
+      "git_commit": "9b5b09f901e49ffe8999b8265f84ba9c757a7f79",
+      "syslog_transit_seconds": 0.015,
+      "clock_uncertainty_seconds": 0.003
+    },
+    {
+      "mode": "syslog",
+      "round": 2,
+      "window_seconds": 40,
+      "saved_seconds": 4.606,
+      "pull_count": 2,
+      "pull_statuses": [
+        "success",
+        "success"
+      ],
+      "git_commit": "a109d8ad135cc122deece5f5846d25951b11d036",
+      "syslog_transit_seconds": 0.018,
+      "clock_uncertainty_seconds": 0.003
+    },
+    {
+      "mode": "periodic",
+      "round": 3,
+      "window_seconds": 40,
+      "saved_seconds": 31.231,
+      "pull_count": 1,
+      "pull_statuses": [
+        "success"
+      ],
+      "git_commit": "cb96ba9f24436f7b489a5966569b5fc9135294df",
+      "syslog_transit_seconds": 0.009,
+      "clock_uncertainty_seconds": 0.003
+    },
+    {
+      "mode": "syslog",
+      "round": 3,
+      "window_seconds": 40,
+      "saved_seconds": 6.143,
+      "pull_count": 1,
+      "pull_statuses": [
+        "success"
+      ],
+      "git_commit": "310e6ef70e40f96591f9a5adf904017bab3fd50b",
+      "syslog_transit_seconds": 0.019,
+      "clock_uncertainty_seconds": 0.003
+    },
+    {
+      "mode": "periodic",
+      "round": 4,
+      "window_seconds": 40,
+      "saved_seconds": 27.93,
+      "pull_count": 1,
+      "pull_statuses": [
+        "success"
+      ],
+      "git_commit": "370e390f3854136bb8f5a6f1ff4198814332cdca",
+      "syslog_transit_seconds": 0.017,
+      "clock_uncertainty_seconds": 0.003
+    },
+    {
+      "mode": "syslog",
+      "round": 4,
+      "window_seconds": 40,
+      "saved_seconds": 4.643,
+      "pull_count": 2,
+      "pull_statuses": [
+        "success",
+        "success"
+      ],
+      "git_commit": "80e526f98963f431a737a2997fa97e7430299fab",
+      "syslog_transit_seconds": 0.048,
+      "clock_uncertainty_seconds": 0.003
+    },
+    {
+      "mode": "periodic",
+      "round": 5,
+      "window_seconds": 40,
+      "saved_seconds": 30.337,
+      "pull_count": 1,
+      "pull_statuses": [
+        "success"
+      ],
+      "git_commit": "2c79e1663906b3c6f70dc771ef1075f1629f0d4b",
+      "syslog_transit_seconds": 0.008,
+      "clock_uncertainty_seconds": 0.004
+    },
+    {
+      "mode": "syslog",
+      "round": 5,
+      "window_seconds": 40,
+      "saved_seconds": 4.313,
+      "pull_count": 2,
+      "pull_statuses": [
+        "success",
+        "success"
+      ],
+      "git_commit": "588d40d8677a74962fe079267a7fbe614e23d170",
+      "syslog_transit_seconds": 0.023,
+      "clock_uncertainty_seconds": 0.003
+    }
+  ]
+}
